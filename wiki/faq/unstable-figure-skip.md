@@ -2,6 +2,7 @@
 tag:
   - bithesis
   - par
+  - upgrade
 ---
 
 # 硕博模板图表上下间距异常，怎么办？
@@ -74,8 +75,27 @@ tag:
 
 BIThesis 设置了许多 CTeX 选项，其中之一会触发 ctex v2.6.5 2026-08-15 及更早版本的一个缺陷（[ctex-kit#1100](https://github.com/CTeX-org/ctex-kit/issues/1100 'ctex: 设置`fixskip=true`时，caption下方与正文的间距不统一 · Issue #1100 · CTeX-org/ctex-kit')）。
 
-如果有条件升级宏包，请升级到 [ctex v2.6.6-rc1](https://github.com/CTeX-org/ctex-kit/releases/tag/ctex-v2.6.6-rc1) 或更新版本。
-<!-- TODO: 待 ctex v2.6.6 发布到 CTAN 后，给出更明确的指引。 -->
+如果有条件升级宏包，请升级到 [ctex v2.6.6-rc1 2026-10-01](https://github.com/CTeX-org/ctex-kit/releases/tag/ctex-v2.6.6-rc1) 或更新版本。
+
+::: details 更新方法 {open}
+
+截至2026年11月，ctex v2.6.6 尚未发布到 CTAN，因此只能手动更新。最简单的方法如下。
+
+1. [下载`ctex-v2.6.6-rc1-4a6e1334.zip`](https://github.com/CTeX-org/ctex-kit/releases/download/ctex-v2.6.6-rc1/ctex-v2.6.6-rc1-4a6e1334.zip)。
+2. 两次解压提取`ctex-v2.6.6-rc1-4a6e1334.zip` → `ctex.tds.zip` → `tex/latex/ctex/ctexbook.cls`。
+3. 将`ctexbook.cls`放到自己项目的`main.tex`旁边。
+
+操作后重新编译，可查看日志确认从`./ctexbook.cls`加载了新版本：
+
+```log
+(./ctexbook.cls
+…
+Document Class: ctexbook 2026/10/01 v2.6.6 Chinese adapter for class book (CTEX)
+```
+
+注意以上方法只是凑活着更新，它会混用新版`ctexbook.cls`与旧版 CTeX 其它文件；不过对于解决间距异常来说足够了。如想严谨更新，请参考 [CTeX 公告中的「如何下载和安装预发版宏包」](https://github.com/CTeX-org/ctex-kit/discussions/820#:~:text=如何下载和安装预发版宏包 '请参与 ctex-kit 的公测（ctex, xeCJK, CJKpunct 等宏包） · CTeX-org/ctex-kit · Discussion #820')。
+
+:::
 
 如果没有条件，请在导言区添加以下代码。不过这段代码只针对 ctex v2.6.5 简单测试过，不排除存在副作用，欢迎反馈。
 
