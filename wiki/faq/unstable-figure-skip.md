@@ -79,21 +79,27 @@ BIThesis 设置了许多 CTeX 选项，其中之一会触发 ctex v2.6.5 2026-08
 
 ::: details 更新方法 {open}
 
-截至2026年11月，ctex v2.6.6 尚未发布到 CTAN，因此只能手动更新。最简单的方法如下。
+ctex v2.6.6 已于2026年11月30日发布。
 
-1. [下载`ctex-v2.6.6-rc1-4a6e1334.zip`](https://github.com/CTeX-org/ctex-kit/releases/download/ctex-v2.6.6-rc1/ctex-v2.6.6-rc1-4a6e1334.zip)。
-2. 两次解压提取`ctex-v2.6.6-rc1-4a6e1334.zip` → `ctex.tds.zip` → `tex/latex/ctex/ctexbook.cls`。
-3. 将`ctexbook.cls`放到自己项目的`main.tex`旁边。
+- 若本地使用 TeX Live 2026，那么用 tlmgr (TeX Live Manager) 正常更新 ctex 即可。
 
-操作后重新编译，可查看日志确认从`./ctexbook.cls`加载了新版本：
+- 若本地使用 TeX Live 2025 或更早版本，或者使用在线平台，那么可以考虑升级 TeX Live 或手动更新 ctex。手动更新最简单的方法如下。
 
-```log
-(./ctexbook.cls
-…
-Document Class: ctexbook 2026/10/01 v2.6.6 Chinese adapter for class book (CTEX)
-```
+  1. [下载`ctex-v2.6.6-300a9f2b.zip`](https://github.com/CTeX-org/ctex-kit/releases/download/ctex-v2.6.6/ctex-v2.6.6-300a9f2b.zip)。
+  2. 两次解压提取`ctex-v2.6.6-300a9f2b.zip` → `ctex.tds.zip` → `tex/latex/ctex/ctexbook.cls`。
+  3. 将`ctexbook.cls`放到自己项目的`main.tex`旁边。
 
-注意以上方法只是凑活着更新，它会混用新版`ctexbook.cls`与旧版 CTeX 其它文件；不过对于解决间距异常来说足够了。如想严谨更新，请参考 [CTeX 公告中的「如何下载和安装预发版宏包」](https://github.com/CTeX-org/ctex-kit/discussions/820#:~:text=如何下载和安装预发版宏包 '请参与 ctex-kit 的公测（ctex, xeCJK, CJKpunct 等宏包） · CTeX-org/ctex-kit · Discussion #820')。
+  操作后重新编译，可查看日志确认从`./ctexbook.cls`加载了新版本：
+
+  ```log
+  (./ctexbook.cls
+  …
+  Document Class: ctexbook 2026/10/01 v2.6.6 Chinese adapter for class book (CTEX)
+  ```
+
+  注意以上方法只是凑活着更新，它会混用新版`ctexbook.cls`与旧版 CTeX 其它文件；不过对于解决间距异常来说足够了。如想严谨更新，请参考 [CTeX 公告中的「如何下载和安装预发版宏包」](https://github.com/CTeX-org/ctex-kit/discussions/820#:~:text=如何下载和安装预发版宏包 '请参与 ctex-kit 的公测（ctex, xeCJK, CJKpunct 等宏包） · CTeX-org/ctex-kit · Discussion #820')。
+
+  当然，有条件最好还是避免手动更新，尽量正常更新。
 
 :::
 
