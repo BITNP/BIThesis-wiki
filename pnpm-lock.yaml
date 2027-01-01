@@ -25,7 +25,7 @@ importers:
         version: 4.0.3
       markdown-it-footnote:
         specifier: ^4.0.0
-        version: 4.0.0
+        version: 4.2.0
       naive-ui:
         specifier: ^2.44.1
         version: 2.45.3(vue@3.5.43(typescript@6.0.3))
@@ -757,8 +757,8 @@ packages:
   mark.js@8.11.1:
     resolution: {integrity: sha512-1I+1qpDt4idfgLQG+BNWmrqku+7/2bi5nLf4YwF8y8zXvmfiTBY3PV3ZibfrjBueCByROpuBjLLFCajqkgYoLQ==}
 
-  markdown-it-footnote@4.0.0:
-    resolution: {integrity: sha512-WYJ7urf+khJYl3DqofQpYfEYkZKbmXmwxQV8c8mO/hGIhgZ1wOe7R4HLFNwqx7TjILbnC98fuyeSsin19JdFcQ==}
+  markdown-it-footnote@4.2.0:
+    resolution: {integrity: sha512-2Tc0V5GZH8zee/jbSBDYVhGpaLzpU2YEjA6+FnRRV4uSmTphiJxRB7WyTPPqIpSqCVVA52/3XsBx2S7ZdPfEqQ==}
 
   mdast-util-to-hast@13.2.1:
     resolution: {integrity: sha512-cctsq2wp5vTsLIcaymblUriiTcZd0CwWtCbLvrOzYCDZoWyMNV8sZ7krj09FSnsiJi3WVsHLM4k6Dq/yaPyCXA==}
@@ -1643,7 +1643,7 @@ snapshots:
 
   mark.js@8.11.1: {}
 
-  markdown-it-footnote@4.0.0: {}
+  markdown-it-footnote@4.2.0: {}
 
   mdast-util-to-hast@13.2.1:
     dependencies:
